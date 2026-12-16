@@ -15,7 +15,7 @@ acordes, percusión, eco, vocoder, plegador, una salida de pulsos lógicos y 64 
 4. Pulsa **COMBO MODE** y gira el encoder para oír cómo el oscilador 2 cambia OUT 1.
    Mueve **RATIO** para cambiar la afinación del oscilador 2.
 
-Abre `patches/Forma Demo.vcv` para tener un ejemplo listo.
+Abre `patches/Forma Basic.vcv` para tener un ejemplo listo.
 
 ## 2. Pantalla y encoder
 

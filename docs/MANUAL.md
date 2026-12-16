@@ -15,7 +15,7 @@ vocoder, a wavefolder, a logic pulse output and 64 presets.
 4. Press **COMBO MODE** and turn the encoder to hear how oscillator 2 changes OUT 1.
    Move **RATIO** to change oscillator 2's pitch.
 
-Open `patches/Forma Demo.vcv` for a ready-made example.
+Open `patches/Forma Basic.vcv` for a ready-made example.
 
 ## 2. The display and the encoder
 
