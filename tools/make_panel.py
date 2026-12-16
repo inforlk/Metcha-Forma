@@ -58,7 +58,7 @@ def encoder(R):
         a = math.radians(i * 6)
         s.append(f'<line x1="{c+math.cos(a)*(R-1.1):.3f}" y1="{c+math.sin(a)*(R-1.1):.3f}" x2="{c+math.cos(a)*(R-0.3):.3f}" y2="{c+math.sin(a)*(R-0.3):.3f}" stroke="#2c2e33" stroke-width="0.25"/>')
     s.append(f'<circle cx="{c}" cy="{c}" r="{R-1.3:.3f}" fill="#17181b"/>')
-    s.append(f'<circle cx="{c}" cy="{c-(R-2.4):.3f}" r="0.55" fill="#f2f2f2"/>')   # punto indicador (gira)
+    s.append(f'<circle cx="{c}" cy="{c-(R-3.4):.3f}" r="0.55" fill="#f2f2f2"/>')   # punto indicador (gira)
     return doc("".join(s), 2 * R, 2 * R)
 def jack(R=3.8):
     c = R
