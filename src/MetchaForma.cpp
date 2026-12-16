@@ -438,8 +438,19 @@ struct CyanLight : GrayModuleLightWidget { CyanLight() { addBaseColor(nvgRGB(0x3
 struct FEncoder : widget::OpaqueWidget {
 	MetchaForma* module = nullptr;
 	widget::SvgWidget* sw;
-	float acc = 0; bool dragged = false;
-	FEncoder() { sw = new widget::SvgWidget; sw->setSvg(Svg::load(comp("Encoder.svg"))); addChild(sw); box.size = sw->box.size; }
+	widget::TransformWidget* tw;
+	float acc = 0, angle = 0; bool dragged = false;
+	FEncoder() {
+		sw = new widget::SvgWidget; sw->setSvg(Svg::load(comp("Encoder.svg")));
+		tw = new widget::TransformWidget; tw->box.size = sw->box.size; tw->addChild(sw); addChild(tw);
+		box.size = sw->box.size;
+	}
+	// el punto blanco gira 18° por paso, para ver que el encoder se mueve
+	void rotate(int steps) {
+		angle = std::fmod(angle + steps * (float) M_PI / 10.f, 2 * (float) M_PI);
+		math::Vec c = box.size.div(2);
+		tw->identity(); tw->translate(c); tw->rotate(angle); tw->translate(c.neg());
+	}
 	void onButton(const ButtonEvent& e) override {
 		if (e.button == GLFW_MOUSE_BUTTON_LEFT) {
 			if (e.action == GLFW_PRESS) { dragged = false; e.consume(this); }
@@ -450,13 +461,15 @@ struct FEncoder : widget::OpaqueWidget {
 	void onDragMove(const DragMoveEvent& e) override {
 		acc += (e.mouseDelta.x - e.mouseDelta.y) / 12.f;
 		int s = (int) acc;
-		if (s && module) { module->encDelta += s; acc -= s; dragged = true; }
+		if (s) { if (module) module->encDelta += s; acc -= s; dragged = true; rotate(s); }
 	}
 	void onDragEnd(const DragEndEvent& e) override {
 		if (!dragged && module) module->encPress++;
 	}
 	void onHoverScroll(const HoverScrollEvent& e) override {
-		if (module) module->encDelta += e.scrollDelta.y > 0 ? 1 : -1;
+		int s = e.scrollDelta.y > 0 ? 1 : -1;
+		if (module) module->encDelta += s;
+		rotate(s);
 		e.consume(this);
 	}
 };

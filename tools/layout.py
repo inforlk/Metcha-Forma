@@ -141,9 +141,9 @@ def art(C):
     head(mx - 4.2, ya + 0.75, -0.85, 0.53, 0.7); head(mx + 4.2, ya + 0.75, 0.85, 0.53, 0.7)
     o.append(f'<path d="M{mx-0.45:.3f},{ya-0.7:.3f} h0.9 l-0.45,0.65 Z" fill="{C["ink"]}"/>')
     # MOD B: etiqueta y círculos - / +
-    T("MOD B", mx, my + 7.3, C["ink"])
+    T("MOD B", mx, my + 8.4, C["ink"])
     for dx, plus in ((-6.5, False), (6.5, True)):
-        cx, cy = mx + dx, my + 7.3 + CAP / 2 - 0.3
+        cx, cy = mx + dx, my + 8.4 + CAP / 2 - 0.3
         o.append(f'<circle cx="{cx:.3f}" cy="{cy:.3f}" r="1.15" fill="{C["ink"]}"/>')
         o.append(f'<path d="M{cx-0.6:.3f},{cy:.3f} h1.2' + (f' M{cx:.3f},{cy-0.6:.3f} v1.2' if plus else '') +
                  f'" stroke="{C["inkinv"]}" stroke-width="0.3"/>')
