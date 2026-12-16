@@ -1,0 +1,61 @@
+// Generado por tools/make_layout.py desde tools/layout.py (mm)
+#pragma once
+#include <rack.hpp>
+namespace L {
+static const rack::math::Vec INTFM_PARAM(32.840f, 49.500f);
+static const rack::math::Vec SHAPE2_PARAM(99.240f, 49.500f);
+static const rack::math::Vec COARSE_PARAM(66.040f, 51.500f);
+static const rack::math::Vec RATIO_PARAM(18.640f, 67.800f);
+static const rack::math::Vec FOLD_PARAM(113.440f, 67.800f);
+static const rack::math::Vec FINE_PARAM(47.490f, 67.800f);
+static const rack::math::Vec SHAPE1_PARAM(84.590f, 67.800f);
+static const rack::math::Vec ENC_PARAM(30.040f, 27.300f);
+static const rack::math::Vec MODB_PARAM(102.040f, 27.300f);
+static const rack::math::Vec WAVEBANK_PARAM(18.040f, 13.200f);
+static const rack::math::Vec COMBO_PARAM(114.040f, 13.200f);
+static const rack::math::Vec SYNCPULSE_PARAM(15.840f, 22.300f);
+static const rack::math::Vec TILT_PARAM(116.240f, 22.300f);
+static const rack::math::Vec MODA_PARAM(15.840f, 31.400f);
+static const rack::math::Vec DELAY_PARAM(116.240f, 31.400f);
+static const rack::math::Vec MULTI_PARAM(18.040f, 40.500f);
+static const rack::math::Vec PERCDECAY_PARAM(114.040f, 40.500f);
+static const rack::math::Vec INTSYNC_PARAM(46.990f, 50.900f);
+static const rack::math::Vec CHORD_PARAM(85.090f, 50.900f);
+static const rack::math::Vec INTSYNC_LIGHT(46.990f, 44.700f);
+static const rack::math::Vec CHORD_LIGHT(85.090f, 44.700f);
+static const rack::math::Vec QUANT_PARAM(32.840f, 70.000f);
+static const rack::math::Vec PERC_PARAM(99.240f, 70.000f);
+static const rack::math::Vec QUANT_LIGHT(32.840f, 63.800f);
+static const rack::math::Vec PERC_LIGHT(99.240f, 63.800f);
+static const rack::math::Vec LFO_PARAM(60.840f, 70.000f);
+static const rack::math::Vec LFO1_LIGHT(67.040f, 70.000f);
+static const rack::math::Vec LFO2_LIGHT(71.640f, 70.000f);
+static const rack::math::Vec RED_LIGHT(30.040f, 16.000f);
+static const rack::math::Vec PEAK_LIGHT(6.040f, 114.000f);
+static const rack::math::Vec PULSE_LIGHT(126.040f, 114.000f);
+static const rack::math::Vec RATIO_ATT_PARAM(16.760f, 84.000f);
+static const rack::math::Vec RATIO_INPUT(16.760f, 101.000f);
+static const rack::math::Vec INTFM_ATT_PARAM(30.840f, 84.000f);
+static const rack::math::Vec INTFM_INPUT(30.840f, 101.000f);
+static const rack::math::Vec FM1_ATT_PARAM(44.920f, 84.000f);
+static const rack::math::Vec FM1_INPUT(44.920f, 101.000f);
+static const rack::math::Vec FOLDCV_ATT_PARAM(59.000f, 84.000f);
+static const rack::math::Vec FOLDCV_INPUT(59.000f, 101.000f);
+static const rack::math::Vec MODA_ATT_PARAM(73.080f, 84.000f);
+static const rack::math::Vec MODA_INPUT(73.080f, 101.000f);
+static const rack::math::Vec SHAPE1_ATT_PARAM(87.160f, 84.000f);
+static const rack::math::Vec SHAPE1_INPUT(87.160f, 101.000f);
+static const rack::math::Vec SHAPE2_ATT_PARAM(101.240f, 84.000f);
+static const rack::math::Vec SHAPE2_INPUT(101.240f, 101.000f);
+static const rack::math::Vec MODB_ATT_PARAM(115.320f, 84.000f);
+static const rack::math::Vec MODB_INPUT(115.320f, 101.000f);
+static const rack::math::Vec PITCH1_INPUT(16.760f, 114.000f);
+static const rack::math::Vec PITCH2_INPUT(30.840f, 114.000f);
+static const rack::math::Vec SYNC_INPUT(44.920f, 114.000f);
+static const rack::math::Vec FOLD_INPUT(59.000f, 114.000f);
+static const rack::math::Vec OUT1_OUTPUT(73.080f, 114.000f);
+static const rack::math::Vec OUT2_OUTPUT(87.160f, 114.000f);
+static const rack::math::Vec PULSE_OUTPUT(101.240f, 114.000f);
+static const rack::math::Vec FOLD_OUTPUT(115.320f, 114.000f);
+static const rack::math::Rect SCREEN(rack::math::Vec(46.640f, 17.800f), rack::math::Vec(38.800f, 16.500f));
+}
